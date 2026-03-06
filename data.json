@@ -1,0 +1,83 @@
+[
+    {
+        "id": "123",
+        "nombre": "Juan Pérez",
+        "telefono": "6677771223",
+        "correo": "juan@correo.com",
+        "domicilio": "Principal 123 Col. Centro",
+        "credito": 5000,
+        "activo": true
+    },
+    {
+        "id": "345",
+        "nombre": "María López",
+        "telefono": "6677774567",
+        "correo": "maria@correo.com",
+        "domicilio": "Secundaria 456 Col. Norte",
+        "credito": 7000,
+        "activo": true
+    },
+    {
+        "id": "505",
+        "nombre": "Carlos García",
+        "telefono": "6677777890",
+        "correo": "carlos@correo.com",
+        "domicilio": "Terceraria 789 Col. Sur",
+        "credito": 8000,
+        "activo": true
+    },
+    {
+        "id": "515",
+        "nombre": "Ana Martínez",
+        "telefono": "6677770123",
+        "correo": "ana@correo.com",
+        "domicilio": "Cuarta 012 Col. Este",
+        "credito": 6000,
+        "activo": true
+    },
+    {
+        "id": "525",
+        "nombre": "Luis Rodríguez",
+        "telefono": "6677774567",
+        "correo": "luis@correo.com",
+        "domicilio": "Quinta 456 Col. Oeste",
+        "credito": 9000,
+        "activo": true
+    },
+    {
+        "id": "535",
+        "nombre": "Sofía Hernández",
+        "telefono": "6677777890",
+        "correo": "sofia@correo.com",
+        "domicilio": "Sexta 789 Col. Noroeste",
+        "credito": 10000,
+        "activo": true
+    },
+    {
+        "id": "545",
+        "nombre": "Miguel Torres",
+        "telefono": "6677770123",
+        "correo": "miguel@correo.com",
+        "domicilio": "Septima 012 Col. Nordeste",
+        "credito": 11000,
+        "activo": true
+    },
+    {
+        "id": "555",
+        "nombre": "Laura Gómez",
+        "telefono": "6677774567",
+        "correo": "laura@correo.com",
+        "domicilio": "Octava 345 Col. Sureste",
+        "credito": 12000,
+        "activo": true
+    },
+    {
+        "id": "565",
+        "nombre": "Diego Sánchez",
+        "telefono": "6677777890",
+        "correo": "diego@correo.com",
+        "domicilio": "Novena 789 Col. Suroeste",
+        "credito": 13000,
+        "activo": true
+    }
+]
